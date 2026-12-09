@@ -1,0 +1,30 @@
+*{
+    text-align: center;
+    font-size: 22;
+    line-height: 35px;
+}
+
+#one {
+    font-family: serif;
+    color: blue;
+}
+
+#two {
+    font-family: sans-serif;
+    color: brown;
+}
+
+#three {
+    font-family: cursive;
+    color: green;
+}
+
+#four {
+    font-family: fantasy;
+    color: palevioletred;
+}
+
+#five {
+    font-family: monospace;
+    color: black;
+}
